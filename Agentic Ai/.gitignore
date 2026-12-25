@@ -1,0 +1,4 @@
+.env
+.venv/
+# Application drafts
+/job-agent/applications/
